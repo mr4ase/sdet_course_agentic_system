@@ -24,6 +24,7 @@ def remediator(state: State) -> dict:
     ][current_position["task_id"]]
     task = find_current_task_info(curriculum=curriculum, progress=progress)
     task_progress["remediation_depth"] += 1
+    task_progress["consecutive_fails"] = 0
 
     depth = task_progress["remediation_depth"]
 
