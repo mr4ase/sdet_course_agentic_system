@@ -5,6 +5,7 @@ from loguru_config import logger
 from pathlib import Path
 from copy import deepcopy
 
+
 def init_progress(curriculum_dict: list, username: str) -> dict:
 
     module_progress = {}
@@ -15,6 +16,7 @@ def init_progress(curriculum_dict: list, username: str) -> dict:
         "scores": [],
         "passed": False,
         "consecutive_fails": 0,
+        "remediation_depth": 0,
     }
 
     for module in curriculum_dict:

@@ -36,8 +36,8 @@ def remediator(state: State) -> dict:
     keypoints_msg = f"Тезисы урока:\n" f"{keypoints_str}\n"
     context_parts.append(keypoints_msg)
     context_parts.append(f"Практическое задание:\n" f"{task['task']}\n")
-    context_parts.append(f"Вид сдачи:\n{SUBMISSION_DESCRIPTIONS[task['submission']]}\n")
-    context_parts.append(f"Режим запуска:\n{RUN_MODE_DESCRIPTIONS[task['run_mode']]}\n")
+    # context_parts.append(f"Вид сдачи:\n{SUBMISSION_DESCRIPTIONS[task['submission']]}\n")
+    # context_parts.append(f"Режим запуска:\n{RUN_MODE_DESCRIPTIONS[task['run_mode']]}\n")
     logger.debug(
         f"Context_parts: Практическое задание: {task["task"]}\n"
         f"Вид сдачи:\n{SUBMISSION_DESCRIPTIONS[task['submission']]}\n"
