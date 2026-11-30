@@ -7,7 +7,7 @@ from graph.graph import graph
 from src.graph_helpers import resolve_pending
 from loguru_config import logger
 
-test_msg_for_tutor = HumanMessage(content="Привет")
+# test_msg_for_tutor = HumanMessage(content="Привет")
 
 # test_msg_for_tutor = HumanMessage(
 #     content="а, понял! вот так?\n```python\ndef test_addition():\n    assert 2 + 2 == 4\n```"
@@ -29,9 +29,11 @@ test_msg_for_tutor = HumanMessage(content="Привет")
 #     content="Я не понял тему. Объясни еще раз, пожалуйста"
 # )
 
-# test_msg_for_tutor = HumanMessage(content="В каком файле писать решение?")
+test_msg_for_tutor = HumanMessage(content="В каком файле писать решение?")
 
-# test_msg_for_tutor = HumanMessage(content="Напомни, что нужно сделать?")
+# test_msg_for_tutor = HumanMessage(
+#     content="ну так получше да, не понимаю что такое ассерт и что оно делает"
+# )
 
 
 config: RunnableConfig = {"configurable": {"thread_id": "1"}}
@@ -64,4 +66,4 @@ for m in messages:
 # Сейчас оставляем текстовое "да"/"нет"; свободные формулировки не понимаются.
 
 # print(graph.get_graph().draw_ascii())
-logger.debug(f"SUMMARY: {state.get('summary')}")
+# logger.info(f"SUMMARY: {state.get('summary')}")

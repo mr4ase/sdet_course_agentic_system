@@ -8,6 +8,10 @@ from langchain.messages import RemoveMessage
 from langmem.short_term import RunningSummary
 
 from graph.state import State
+from system_prompts.summary_prompt import (
+    initial_summary_prompt,
+    existing_summary_prompt,
+)
 
 from config import (
     THE_USER,
@@ -69,6 +73,8 @@ def progress_manager(state: State) -> dict:
         max_tokens=MAX_TOKENS,
         max_tokens_before_summary=MAX_TOKEN_BEFORE_SUMMARY,
         max_summary_tokens=MAX_SUMMARY_TOKENS,
+        initial_summary_prompt=initial_summary_prompt,
+        existing_summary_prompt=existing_summary_prompt,
     )
 
     update_dict = {
